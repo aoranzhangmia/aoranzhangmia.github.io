@@ -2,27 +2,25 @@
 layout: page
 permalink: /research/
 title: research
-description: Learning structure and dynamics from incomplete observations.
+description: Optimization, statistics, and machine learning.
 nav: true
 nav_order: 2
 ---
 
-I use optimization, statistics, and machine learning to study how complex systems are organized and how they respond to change.
+I study how the relationships within a system shape its behavior. My interests span the mathematical foundations of machine learning and their applications in the biological and environmental sciences.
 
-## Graph learning and network inference
+## Graphs and networks
 
-How much of a network can we recover from partial observations? I model both the connections in a network and the way we observe them. This helps distinguish changes in the network itself from changes in how we sample it.
+I’m interested in how local interactions give rise to patterns across an entire network, and what those patterns reveal about the connections between its parts.
 
-## Gromov–Wasserstein optimal transport
+## Optimal transport and geometry
 
-Two ecosystems can have similar food webs even if they share no species. Gromov–Wasserstein (GW) optimal transport lets us compare such systems through their internal relationships. My work focuses on efficient algorithms for the GW problem and their convergence guarantees.
+What makes two systems similar when we describe them in different ways? I study how to define distances that reflect their underlying structure and how to compute those distances efficiently.
 
-## Dynamical systems and generative modeling
+## Learning in dynamical systems
 
-I study how the structure of a system shapes the way a local change spreads through it. I use neural operators to learn these responses and statistical tests to assess whether generative models capture how a system evolves over time.
+I’m interested in how models learn from a system’s history and how well they predict its behavior as conditions change.
 
-## Ecology and environmental change
+## Statistical inference and uncertainty
 
-I work with ecologists to understand how climate and human activity shape interactions among species. By combining biological observations with environmental records, I study how communities change across regions and over time.
-
-[View all publications and preprints]({{ '/publications/' | relative_url }})
+When several explanations fit the same observations, which conclusions still hold? I study how modeling assumptions affect what we can infer from data and how we quantify uncertainty.
