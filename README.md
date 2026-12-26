@@ -11,7 +11,7 @@ Personal academic website built with [al-folio](https://github.com/alshedivat/al
 - Publications: `_bibliography/papers.bib` (set `selected={true}` to feature a paper on the homepage)
 - Research: `_pages/research.md`
 - Web CV: `_pages/cv.md`
-- Downloadable CV: replace `Aoran_Zhang_Academic_CV.pdf`, keeping its filename unchanged
+- Downloadable CV: replace `Aoran_Zhang_Academic_CV.pdf`, keeping its filename unchanged. Update the `?v=YYYYMMDD` date in `_data/socials.yml` so the download links request a fresh copy.
 - News: add a dated Markdown file under `_news/`
 - Contact and profile links: `_data/socials.yml`
 

@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-**[Download my academic CV (PDF)]({{ '/Aoran_Zhang_Academic_CV.pdf' | relative_url }})**
+**[Download my academic CV (PDF)]({{ site.data.socials.cv_pdf | relative_url }})**
 
 ## Education
 

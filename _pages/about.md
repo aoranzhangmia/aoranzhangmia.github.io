@@ -20,4 +20,4 @@ My research lies at the intersection of **optimization, statistics, and machine 
 
 My recent work studies feasible Gromov–Wasserstein learning, sparse ecological network recovery under imperfect detection, and goodness-of-fit testing for time series. See my [research overview]({{ '/research/' | relative_url }}) and [full publication list]({{ '/publications/' | relative_url }}).
 
-**[Download my CV (PDF)]({{ '/Aoran_Zhang_Academic_CV.pdf' | relative_url }})** · [Google Scholar](https://scholar.google.com/citations?user=fo0UCzoAAAAJ&hl=en) · [GitHub](https://github.com/aoranzhangmia) · [Email](mailto:az73@rice.edu)
+**[Download my CV (PDF)]({{ site.data.socials.cv_pdf | relative_url }})** · [Google Scholar](https://scholar.google.com/citations?user=fo0UCzoAAAAJ&hl=en) · [GitHub](https://github.com/aoranzhangmia) · [Email](mailto:az73@rice.edu)
