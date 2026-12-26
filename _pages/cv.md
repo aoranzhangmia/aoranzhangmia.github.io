@@ -25,7 +25,9 @@ Machine learning for complex and high-dimensional data; reliable and scalable le
 
 ## Publications
 
-**Aoran Zhang** and César A. Uribe. [Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264). Accepted to **ICLR 2027**.
+**Aoran Zhang** and César A. Uribe. [Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264). Accepted to **ICLR 2027**. The **OPT** and **GDDL** workshops at NeurIPS 2026 also accepted versions of this work.
+
+**Aoran Zhang**, Tianyao Wei, Maria J. Guerrero, and César A. Uribe. [Sparse Network Inference under Imperfect Detection and its Application to Ecological Networks](https://arxiv.org/abs/2604.18820). Workshop version accepted at **TCCML**, NeurIPS 2026.
 
 [All publications and preprints]({{ '/publications/' | relative_url }})
 
