@@ -2,33 +2,27 @@
 layout: page
 permalink: /research/
 title: research
-description: Reliable learning and inference for structured, high-dimensional data.
+description: Learning structure and dynamics from incomplete observations.
 nav: true
 nav_order: 2
 ---
 
-I use optimization and statistics to match graphs, recover missing interactions in ecological networks, and test whether generative models reproduce the patterns in observed data.
+I use optimization, statistics, and machine learning to study how complex systems are organized and how they respond to change.
 
-## Optimization and optimal transport
+## Graph learning and network inference
 
-Our **adaptive Bregman algorithm** matched nodes across graphs with accuracy comparable to fixed-penalty KL-BAPG while cutting violations of the transport constraints by more than half. We also proved that the algorithm satisfies these constraints in the limit.
+How much of a network can we recover from partial observations? I model both the connections in a network and the way we observe them. This helps distinguish changes in the network itself from changes in how we sample it.
 
-[Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264) · Accepted to **ICLR 2027**. Workshop versions accepted at **OPT** and **GDDL**, NeurIPS 2026.
+## Gromov–Wasserstein optimal transport
 
-## Structured inference for scientific data
+Two ecosystems can have similar food webs even if they share no species. Gromov–Wasserstein (GW) optimal transport lets us compare such systems through their internal relationships. My work focuses on efficient algorithms for the GW problem and their convergence guarantees.
 
-Field surveys can miss interactions between species. Our model estimates how often this happens while reconstructing the network. It predicted unseen counts more accurately than a standard Poisson factorization model across three ecological datasets, from pollinator surveys to acoustic recordings.
+## Dynamical systems and generative modeling
 
-[Sparse Network Inference under Imperfect Detection and its Application to Ecological Networks](https://arxiv.org/abs/2604.18820) · Workshop version accepted at **Tackling Climate Change with Machine Learning (TCCML)**, NeurIPS 2026.
+I study how the structure of a system shapes the way a local change spreads through it. I use neural operators to learn these responses and statistical tests to assess whether generative models capture how a system evolves over time.
 
-## Statistical evaluation of generative models
+## Ecology and environmental change
 
-Our **RENAL test** checks whether a generative model captures how past observations shape future ones. On weather records and earthquake catalogs, RENAL achieved higher average accuracy than the widely used maximum mean discrepancy test.
+I work with ecologists to understand how climate and human activity shape interactions among species. By combining biological observations with environmental records, I study how communities change across regions and over time.
 
-[Recurrent Neural Goodness-of-Fit Test for Time Series](https://proceedings.mlr.press/v258/zhang25i.html) · AISTATS 2025.
-
-## Computational approaches to behavioral science
-
-We found a consistent pattern across **four reaching studies**. Older participants took longer to start and complete each movement, and their reaches were less precise.
-
-[Large reaching datasets quantify the impact of age, sex/gender, and experience on motor control](https://www.nature.com/articles/s44271-025-00383-7) · Communications Psychology, 2026.
+[View all publications and preprints]({{ '/publications/' | relative_url }})
