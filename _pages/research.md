@@ -13,7 +13,7 @@ I study how optimization and statistical principles can make machine learning me
 
 Gromov–Wasserstein learning compares data through their internal relationships, making it useful for graph alignment and learning across different domains. My work on **adaptive Bregman alternating projections** studies how to achieve feasibility and stationarity for the original constrained problem while retaining useful alignment performance.
 
-[Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264) · 2026 preprint; workshop papers accepted to GDDL and OPT at NeurIPS 2026.
+[Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264) · Accepted to **ICLR 2027**. Related workshop papers were accepted to GDDL and OPT at NeurIPS 2026.
 
 ## Structured inference for scientific data
 

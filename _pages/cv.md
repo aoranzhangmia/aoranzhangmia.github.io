@@ -23,7 +23,11 @@ Additional major in Artificial Intelligence
 
 Machine learning for complex and high-dimensional data; reliable and scalable learning; representation and generative models; computational methods for scientific applications.
 
-See my [publications]({{ '/publications/' | relative_url }}) for papers and preprints.
+## Publications
+
+**Aoran Zhang** and César A. Uribe. [Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264). Accepted to **ICLR 2027**.
+
+[All publications and preprints]({{ '/publications/' | relative_url }})
 
 ## Selected presentations
 
